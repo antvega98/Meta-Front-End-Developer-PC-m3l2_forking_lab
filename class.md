@@ -1,1 +1,1 @@
-thank you for creating the repopwd
+thank you for creating the repo
